@@ -12,4 +12,7 @@
 |9|support to stay static|stand to support|tabular support|wheel cart|hi hat stand|
 |10|control the vibration of cymbal|holding it stiffly |a touch  with cloth|mechanical tongs|choking the cymbals|
 
+# concept 1
+
+![](https://imgur.com/rBS0sio.jpeg)
   

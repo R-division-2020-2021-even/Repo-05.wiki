@@ -1,0 +1,24 @@
+# d.bill of materials
+## sub system 1:mechanical components
+|si no|part name|material with which it is made|specifications|quantity required|fabrication process if required|
+|-----|---------|------------------------------|--------------|-----------------|-------------------------------|
+|1| outer rod|PVC|outer-dia-2cm-len-24cm|1|cutting|
+|2|inner rod|PVC|dia-1.5cm-len-28cm|1|cutting|
+|3|rack and pinion|plastic|rack len-5cm,pinion-dia-1cm|1 pair|-|
+|4|cymbals|aluminium|dia-10cm,thikness-0.3cm|2|cutting and bending|
+|5|control box|plastic|8*6*4cm box|1|cutting|
+|6|table|plywood|dia-15cm-height-10cm|1|cuttingand fixing|
+|7| support to outer rod|plastic|dia-5cm|1|cutting|
+|8| rods|plastic|len-8cm|1|cutting|
+|9|motor box|plastic||1|cutting and bending|
+## subsystem 2:electronic components
+|si no|part name|material with which it is made|specifications|quantity required|fabrication process if required|
+|-----|---------|------------------------------|--------------|-----------------|-------------------------------|
+|1|SG 90 motor|||1|-|
+|2|jumper wire|||1/2 set|-|
+|3|arduino uno|||1|-|
+|4|relay|||1|-|
+|5|buttons|||4|-|
+|6|ir sensors|||1|-|
+|7|bluetooth|||1|-|
+|8|adapter||3-7.2V|1|-|

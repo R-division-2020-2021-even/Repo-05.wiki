@@ -14,11 +14,11 @@
 ## subsystem 2:electronic components
 |si no|part name|material with which it is made|specifications|quantity required|fabrication process if required|
 |-----|---------|------------------------------|--------------|-----------------|-------------------------------|
-|1|SG 90 motor|||1|-|
+|1|SG 90 motor||required torque-0.67kg-cm,rpm-150|1|-|
 |2|jumper wire|||1/2 set|-|
 |3|arduino uno|||1|-|
 |4|relay|||1|-|
 |5|buttons|||4|-|
 |6|ir sensors|||1|-|
 |7|bluetooth|||1|-|
-|8|adapter||3-7.2V|1|-|
+|8|adapter||3-7.2V,power-10watts|1|-|

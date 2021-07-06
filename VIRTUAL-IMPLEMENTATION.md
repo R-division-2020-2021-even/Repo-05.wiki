@@ -12,6 +12,7 @@
 |8| rods|plastic|len-8cm|1|cutting|
 |9|motor box|plastic||1|cutting and bending|
 |10|nuts and bolts|metals|-|8nuts 8 bolts|-|
+|11|rod supporter box|plastic|-|1|-| 
 ## subsystem 2:electronic components
 |si no|part name|material with which it is made|specifications|quantity required|fabrication process if required|
 |-----|---------|------------------------------|--------------|-----------------|-------------------------------|

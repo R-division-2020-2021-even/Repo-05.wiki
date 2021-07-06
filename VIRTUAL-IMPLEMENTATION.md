@@ -22,3 +22,5 @@
 |6|ir sensors|||1|-|
 |7|bluetooth|||1|-|
 |8|adapter||3-7.2V,power-10watts|1|-|
+
+

@@ -11,11 +11,11 @@
 |7| support to outer rod|plastic|dia-5cm len-24cms|1|cutting|
 |8| rods|plastic|len-8cm|1|cutting|
 |9|motor box|plastic||1|cutting and bending|
+|10|nuts and bolts|metals|-|8nuts 8 bolts|-|
 ## subsystem 2:electronic components
 |si no|part name|material with which it is made|specifications|quantity required|fabrication process if required|
 |-----|---------|------------------------------|--------------|-----------------|-------------------------------|
 |1|SG 90 motor||required torque-0.67kg-cm,rpm-150|1|-|
-|2|jumper wire|||1/2 set|-|
 |3|arduino uno|||1|-|
 |4|relay|||1|-|
 |5|buttons|||4|-|

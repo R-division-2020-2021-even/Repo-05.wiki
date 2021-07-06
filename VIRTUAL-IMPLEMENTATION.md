@@ -16,7 +16,7 @@
 ## subsystem 2:electronic components
 |si no|part name|material with which it is made|specifications|quantity required|fabrication process if required|
 |-----|---------|------------------------------|--------------|-----------------|-------------------------------|
-|1|SG 90 motor||required torque-0.67kg-cm,rpm-150|1|-|
+|1|Dc motor||required torque-0.67kg-cm,rpm-150|1|-|
 |3|arduino uno|||1|-|
 |4|relay|||1|-|
 |5|buttons|||4|-|

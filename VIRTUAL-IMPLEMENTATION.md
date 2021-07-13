@@ -18,10 +18,10 @@
 |-----|---------|------------------------------|--------------|-----------------|-------------------------------|
 |1|Dc motor||required torque-0.67kg-cm,rpm-150|1|-|
 |3|arduino uno|||1|-|
-|4|relay|||1|-|
+|4|H-bridge motor driver|||1|-|
 |5|buttons|||4|-|
 |6|ir sensors|||1|-|
 |7|bluetooth|||1|-|
-|8|adapter||3-7.2V,power-10watts|1|-|
+|8|adapter||voltage-12v,power-10watts|1|-|
 
 

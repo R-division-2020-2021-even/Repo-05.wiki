@@ -24,4 +24,9 @@
 |7|bluetooth|||1|-|
 |8|adapter||voltage-12v|1|-|
 
+## motor and battery sizing
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/854e0aa6bfd49d252f18479d751b69f2e5f60e8e/mbs.png)
+
+## circuit in tinkercad
+
 

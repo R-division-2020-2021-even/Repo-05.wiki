@@ -24,6 +24,20 @@
 |7|bluetooth|||1|-|
 |8|adapter||voltage-12v|1|-|
 
+## 3D model 
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/6a5f9917b0f6521dd298cf34f026225ae5c97244/Screenshot%20(95).png)
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/6a5f9917b0f6521dd298cf34f026225ae5c97244/Screenshot%20(96).png)
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/6a5f9917b0f6521dd298cf34f026225ae5c97244/Screenshot%20(97).png)
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/6a5f9917b0f6521dd298cf34f026225ae5c97244/Screenshot%20(98).png)
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/6a5f9917b0f6521dd298cf34f026225ae5c97244/Screenshot%20(99).png)
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/6a5f9917b0f6521dd298cf34f026225ae5c97244/Screenshot%20(100).png)
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/6a5f9917b0f6521dd298cf34f026225ae5c97244/Screenshot%20(101).png)
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/6a5f9917b0f6521dd298cf34f026225ae5c97244/Screenshot%20(102).png)
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/6a5f9917b0f6521dd298cf34f026225ae5c97244/Screenshot%20(103).png)
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/6a5f9917b0f6521dd298cf34f026225ae5c97244/Screenshot%20(105).png)
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/6a5f9917b0f6521dd298cf34f026225ae5c97244/Screenshot%20(106).png)
+
+
 ## motor and battery sizing
 ![](https://github.com/R-division-2020-2021-even/Repo-05/blob/854e0aa6bfd49d252f18479d751b69f2e5f60e8e/mbs.png)
 

@@ -22,6 +22,6 @@
 |5|buttons|||4|-|
 |6|ir sensors|||1|-|
 |7|bluetooth|||1|-|
-|8|adapter||voltage-12v,power-10watts|1|-|
+|8|adapter||voltage-12v|1|-|
 
 

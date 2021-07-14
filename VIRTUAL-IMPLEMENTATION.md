@@ -28,5 +28,7 @@
 ![](https://github.com/R-division-2020-2021-even/Repo-05/blob/854e0aa6bfd49d252f18479d751b69f2e5f60e8e/mbs.png)
 
 ## circuit in tinkercad
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/5563db691eaefcf56553ac750cff2b71e4b9addb/circuit.png)
+
 
 

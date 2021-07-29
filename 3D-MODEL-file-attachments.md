@@ -1,0 +1,1 @@
+[zip file](https://github.com/R-division-2020-2021-even/Repo-05/blob/b2faf96abfb2f1a14c1b423c3cb54cb5fa84efd3/EE%203D%20models.rar)

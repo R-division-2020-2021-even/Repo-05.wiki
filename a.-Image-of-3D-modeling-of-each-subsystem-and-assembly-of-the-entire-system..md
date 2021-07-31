@@ -1,0 +1,12 @@
+# a. Image of 3D modeling of each subsystem and assembly of the entire system. 
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/6a5f9917b0f6521dd298cf34f026225ae5c97244/Screenshot%20(95).png)
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/6a5f9917b0f6521dd298cf34f026225ae5c97244/Screenshot%20(96).png)
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/6a5f9917b0f6521dd298cf34f026225ae5c97244/Screenshot%20(97).png)
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/6a5f9917b0f6521dd298cf34f026225ae5c97244/Screenshot%20(98).png)
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/6a5f9917b0f6521dd298cf34f026225ae5c97244/Screenshot%20(99).png)
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/6a5f9917b0f6521dd298cf34f026225ae5c97244/Screenshot%20(100).png)
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/6a5f9917b0f6521dd298cf34f026225ae5c97244/Screenshot%20(101).png)
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/6a5f9917b0f6521dd298cf34f026225ae5c97244/Screenshot%20(102).png)
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/6a5f9917b0f6521dd298cf34f026225ae5c97244/Screenshot%20(103).png)
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/6a5f9917b0f6521dd298cf34f026225ae5c97244/Screenshot%20(105).png)
+![](https://github.com/R-division-2020-2021-even/Repo-05/blob/888e650308200b1c16415b97bb02373eaf04e717/controlboard.png)

@@ -1,0 +1,25 @@
+# d. BOM(Bill of material) of each subsystem and  entire system.
+## sub system 1:mechanical components
+|si no|part name|material with which it is made|specifications|quantity required|fabrication process if required|
+|-----|---------|------------------------------|--------------|-----------------|-------------------------------|
+|1| outer rod|PVC|outer-dia-2cm-len-24cm|1|cutting|
+|2|inner rod|PVC|dia-1.5cm-len-28cm|1|cutting|
+|3|rack and pinion|plastic|rack len-5cm,pinion-dia-1cm|1 pair|-|
+|4|cymbals|aluminium|dia-10cm,thikness-0.3cm|2|cutting and bending|
+|5|control box|plastic|8*  6*  4cm box|1|cutting|
+|6|table|plywood|dia-15cm-height-10cm|1|cuttingand fixing|
+|7| support to outer rod|plastic|dia-5cm len-24cms|1|cutting|
+|8| rods|plastic|len-8cm|1|cutting|
+|9|motor box|plastic||1|cutting and bending|
+|10|nuts and bolts|metals|-|8nuts 8 bolts|-|
+|11|rod supporter box|plastic|-|1|-| 
+## subsystem 2:electronic components
+|si no|part name|material with which it is made|specifications|quantity required|fabrication process if required|
+|-----|---------|------------------------------|--------------|-----------------|-------------------------------|
+|1|Dc motor||required torque-0.67kg-cm,rpm-150|1|-|
+|3|arduino uno|||1|-|
+|4|H-bridge motor driver|||1|-|
+|5|buttons|||4|-|
+|6|ir sensors|||1|-|
+|7|bluetooth|||1|-|
+|8|adapter||voltage-12v|1|-|
